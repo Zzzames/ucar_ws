@@ -1,0 +1,10 @@
+<launch>
+    <arg name="package_path" default = "$(find xf_mic_tts_offline)" />
+  
+    <node pkg="xf_mic_tts_offline" type="xf_mic_tts_offline_node" name="xf_mic_tts_offline_node" output="screen">
+      <param name="source_path" type="string" value="$(arg package_path)"/>
+      <param name="appid" type="string" value="6df271c6"/>
+    </node>
+
+    <!--node pkg="xf_mic_tts_offline" type="play_client_node" name="play_client_node" output="screen"/-->
+  </launch>
